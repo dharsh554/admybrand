@@ -14,12 +14,13 @@ interface MetricCardProps {
   className?: string;
 }
 
-const iconMap = {
-  revenue: DollarSign,
-  users: Users,
-  conversions: Target,
-  growth: Percent,
-};
+// Icon mapping for different metric types
+// const iconMap = {
+//   revenue: DollarSign,
+//   users: Users,
+//   conversions: Target,
+//   growth: Percent,
+// };
 
 export function MetricCard({ 
   title, 

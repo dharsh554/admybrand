@@ -45,7 +45,7 @@ export function DataTable({ data, className }: DataTableProps) {
 
   // Filter and sort data
   const filteredAndSortedData = useMemo(() => {
-    let filtered = data.filter((item) =>
+    const filtered = data.filter((item) =>
       item.campaign.toLowerCase().includes(searchTerm.toLowerCase()) &&
       (dateFilter === "" || item.date.startsWith(dateFilter))
     );
